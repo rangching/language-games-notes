@@ -10,7 +10,7 @@ window.SERIES_TRAILER = "";  // 系列前導片 ID（延續型系列）
 
 window.VIDEO_LINKS = {
   u01: { youtube: "XqcHtghnEuw", mp4: "", duration: "12:39", sections: [0, 13, 52, 126, 275.8, 387.3, 514.3, 636.1], noVoice: "", short: "" },
-  u02: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
+  u02: { youtube: "1usGuQ7yV5w", mp4: "", duration: "13:50", sections: [0, 13, 55.7, 147.6, 272.8, 398.9, 503.9, 622.4], noVoice: "", short: "" },
   u03: { youtube: "IKvSUgoPnuU", mp4: "", duration: "14:16", sections: [0, 13, 62.9, 167.2, 317.1, 444.6, 561.3, 720.7], noVoice: "", short: "" },
   u04: { youtube: "LW5yZSFCpGM", mp4: "", duration: "13:37", sections: [0, 13, 61.7, 173.6, 317.9, 446.9, 565.1, 689.9], noVoice: "", short: "" },
   u05: { youtube: "cezfuuHQEHc", mp4: "", duration: "13:33", sections: [0, 13, 54.8, 191.3, 316, 444.3, 550.5, 666.2], noVoice: "", short: "" },
@@ -20,6 +20,6 @@ window.VIDEO_LINKS = {
   u09: { youtube: "KADTFQagXXk", mp4: "", duration: "14:49", sections: [0, 13, 61.5, 171.3, 299.2, 493.9, 617.7, 732.5], noVoice: "", short: "" },
   u10: { youtube: "qp7h_fow838", mp4: "", duration: "14:34", sections: [0, 13, 62.2, 187.9, 302.2, 414.1, 545.2, 695.6], noVoice: "", short: "" },
   u11: { youtube: "7HlWf5KSl64", mp4: "", duration: "14:40", sections: [0, 13, 68.8, 170.5, 294.9, 409.9, 521.8, 667.8], noVoice: "", short: "" },
-  u12: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" },
-  u13: { youtube: "", mp4: "", duration: "", sections: null, noVoice: "", short: "" }
+  u12: { youtube: "1pUsU7ExVjo", mp4: "", duration: "14:39", sections: [0, 13, 73.3, 193.6, 299.7, 409.3, 499.3, 689.3], noVoice: "", short: "" },
+  u13: { youtube: "zm6HPWkc-i0", mp4: "", duration: "14:12", sections: [0, 13, 67.1, 174.8, 312.6, 435.9, 588.5, 715.6], noVoice: "", short: "" }
 };
